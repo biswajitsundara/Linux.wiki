@@ -60,3 +60,13 @@ cat > myfile.txt
 rm <file_name>
 E.g rm myfile.txt
 ```
+
+**6. Copy file/directory**
+* Using `cp` command we can copy files and directories
+* Lets say there's an existing file `hi.txt` with contents
+* And we have an empty file `hello.txt`
+* And we want to copy the contents from `hi` to `hello`
+```console
+cp <existing_file> <new_file>
+E.g cp hi.txt hello.txt
+```
